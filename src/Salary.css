@@ -1,0 +1,117 @@
+/* Full Background */
+.salary-page-bg {
+  min-height: 100vh;
+  padding-top: 150px; /* FIX: Push background below navbar */
+  background-image: url("i3.avif");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  width: 217.5%;
+}
+
+/* NAVBAR */
+.navbar {
+  width: 100%;
+  height: 70px;
+  background: rgba(0, 41, 82, 0.85);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 25px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 999;
+}
+
+.logo {
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.hamburger {
+  cursor: pointer;
+}
+
+.right-section {
+  display: flex;
+  align-items: center;
+}
+
+.auth-btn,
+.logout-btn {
+  margin-left: 15px;
+  padding: 8px 14px;
+  background: white;
+  color: #002952;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  border: none;
+  text-decoration: none;
+}
+
+.welcome-text {
+  color: white;
+  margin-right: 10px;
+}
+
+/* SALARY CONTAINER */
+.salary-container {
+  margin-top: 40px; /* Reduced because padding-top already added */
+  background: rgba(255, 255, 255, 0.88);
+  padding: 25px;
+  width: 90%;
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.2);
+}
+
+/* TABLE */
+.salary-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+.salary-table th,
+.salary-table td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: center;
+}
+
+.salary-table th {
+  background: #002952;
+  color: white;
+  font-size: 16px;
+}
+
+.salary-table tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+/* No data text */
+.no-data {
+  font-size: 18px;
+  padding: 20px;
+  color: darkred;
+  font-weight: bold;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  .salary-container {
+    width: 95%;
+    padding: 15px;
+  }
+
+  .salary-table th,
+  .salary-table td {
+    font-size: 12px;
+    padding: 8px;
+  }
+}
